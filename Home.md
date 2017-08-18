@@ -1,2 +1,0 @@
-Welcome to the VVSCodeReviewStandard wiki!
-按照原则：apple官方对外提供的只读属性，我们不知道系统内部会在什么时候调用这个get方法，所以容易引起一些错误。比如覆写控制器的isViewLoaded属性。
